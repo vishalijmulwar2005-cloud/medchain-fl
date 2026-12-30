@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F3F6FC;
+  --color-ink: #142342;
+  --color-ink-soft: #53627A;
+  --color-ink-faint: #8793A7;
+  --color-line: #E1E8F2;
+  --color-teal: #2563EB;
+  --color-teal-deep: #1D4ED8;
+  --color-teal-wash: #EAF1FF;
+  --color-amber: #B7791F;
+  --color-amber-deep: #8A5A13;
+  --color-amber-wash: #FFF6E5;
+  --color-alarm: #C2413B;
+  --color-alarm-wash: #FDECEC;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html { background: #F3F6FC; }
+body { @apply bg-paper text-ink font-sans antialiased; font-feature-settings: "tnum" 1; }
+:focus-visible { outline: 2px solid #2563EB; outline-offset: 2px; border-radius: 6px; }
+::selection { background: #DBEAFE; }
+input[type="range"], input[type="checkbox"] { accent-color: #2563EB; }
+input[type="checkbox"] { width: 1rem; height: 1rem; }
+button, a, select, input, textarea { transition-duration: 150ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "medchain-fl-server",
+  "version": "1.0.0",
+  "description": "Backend for MedChain FL: privacy-preserving healthcare data sharing with blockchain and federated learning",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed/seed.js",
+    "test:engine": "node seed/engineTest.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^12.1.0"
+  }
+}
